@@ -91,6 +91,7 @@ For a whole portfolio of projects, not one repo:
 | 18 | [Video back-catalog optimization](prompts/18-video-back-catalog.md) | 15 ranked revival experiments with draft metadata |
 | 19 | [Portfolio investment committee](prompts/19-portfolio-investment-committee.md) | Scale / maintain / pivot / shut down, with evidence |
 | 20 | [Improve the machine](prompts/20-improve-the-machine.md) | 10 compounding improvements, tested and packaged |
+| 21 | [Turn old agent sessions into evals](prompts/21-agent-trace-evals.md) | A private benchmark built from your logs and before-and-after results |
 
 ## Rules for big and unattended runs
 
