@@ -93,6 +93,16 @@ For a whole portfolio of projects, not one repo:
 | 20 | [Improve the machine](prompts/20-improve-the-machine.md) | 10 compounding improvements, tested and packaged |
 | 21 | [Turn old agent sessions into evals](prompts/21-agent-trace-evals.md) | A private benchmark built from your logs and before-and-after results |
 
+For your plan itself, from people who measured their own usage:
+
+| # | Prompt | What you get back |
+|---|--------|-------------------|
+| 22 | [Usage autopsy: what ate your limit](prompts/22-usage-autopsy.md) | Your 20 costliest sessions, the cause of each, a rerunnable script |
+| 23 | [Price your month at API rates](prompts/23-api-price-receipt.md) | API-equivalent cost by model and project, next to what shipped |
+| 24 | [Overnight question queue](prompts/24-overnight-question-queue.md) | 10 research reports by morning, each resumable |
+| 25 | [Reset-day oracle](prompts/25-reset-day-oracle.md) | One-page memos on your five hardest open questions |
+| 26 | [Run a job only when quota is spare](prompts/26-quota-gated-background-runs.md) | A scheduler that turns expiring quota into small PRs |
+
 ## Rules for big and unattended runs
 
 - **Write the plan first.** Most plans have a rolling ~5-hour cap and a weekly cap. A
