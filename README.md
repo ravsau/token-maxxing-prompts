@@ -61,8 +61,10 @@ fifty websites is outcome maxxing.
 
 ## Ready-made prompts
 
-The meta prompt often points at a repo. These are the jobs it usually names. Each
-file cites where the method originated and states the limit of that evidence.
+The meta prompt often points at a repo. These are the jobs it usually names. Prompts
+1-11 and 22-26 cite a published method or the person who ran it, with the limit of
+that evidence. 21 builds on 15. 12-20 came from an AI assistant's answer and are not
+yet tested here; a PR with a real source or your results is welcome.
 
 | # | Prompt | What you get back |
 |---|--------|-------------------|
