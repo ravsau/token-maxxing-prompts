@@ -62,7 +62,7 @@ fifty websites is outcome maxxing.
 ## Ready-made prompts
 
 The meta prompt often points at a repo. These are the jobs it usually names. Prompts
-1-11, 22-24 and 27-31 cite a published method or the person who ran it, with the limit of
+1-11, 22-24 and 27-32 cite a published method or the person who ran it, with the limit of
 that evidence. 12, 15 and 16 came from an AI assistant's answer and are not yet tested
 here; a PR with a real source or your results is welcome. Prompts that were too niche
 or overlapped with another one are in [archive/](archive/), so some numbers are skipped.
@@ -80,9 +80,11 @@ the post and its author. Counts were read on Dec 23, 2026.
 | 7,895 | 6 | [Mine sessions into a reusable skill](prompts/06-mine-into-skill.md) | [@reach_vb](https://x.com/reach_vb/status/2058538305872949490) | The smallest reusable skill/CLI/subagent |
 | 7,610 | 31 | [Pre-launch security check](prompts/31-pre-launch-security-check.md) | [@suraj_sharma14](https://x.com/suraj_sharma14/status/2131313038560989213) | Common holes with a file, a line and a fix |
 | 7,561 | 30 | [Delete first](prompts/30-delete-first.md) | [@Voxyz_ai](https://x.com/Voxyz_ai/status/2124548469540974596) | A smaller codebase + a list of doubts to decide |
+| 2,900* | 32 | [Find what your agents wait on](prompts/32-agent-wait-audit.md) | [@theo](https://x.com/theo/status/2136193757372686745) | Hours lost to slow commands, polling and sleep + timed fixes |
 | 1,805 | 4 | [Code archaeology](prompts/04-code-archaeology.md) | [@emanueledpt](https://x.com/emanueledpt/status/2111457244311347691) | A module map + evidence-backed cleanup candidates |
 
-\* For the whole article. This prompt is one of its examples.
+\* For the whole article or thread. This prompt is one of its examples. The count for 32 is
+rounded and was read on Dec 24, 2026.
 
 ### All the others
 
