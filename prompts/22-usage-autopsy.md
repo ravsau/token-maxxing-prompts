@@ -27,6 +27,12 @@ Save the script so I can rerun it weekly. Report only what the logs show; mark
 anything the logs cannot answer.
 ```
 
+**Notes**
+
+- This needs old logs. Set your agents to keep at least 6 months of history (in Claude
+  Code, `cleanupPeriodDays` in `settings.json`). Tip from
+  [Theo](https://x.com/theo/status/2136193754206015597).
+
 **Origin**
 
 - Johanna Larsson, [How to hit your Claude weekly limit](https://jola.dev/posts/how-to-run-out-of-usage):

@@ -31,6 +31,10 @@ you did not reach 100x, show me what is in the way.
 **Notes**
 
 - You will usually miss the big number. The point is the size of the change it tries.
+- If the agent stops early, send this: "These are good wins, but none of them is the big
+  one. Keep hunting." From [Theo](https://x.com/theo/status/2136193758953976207), who credits
+  [@tobi](https://x.com/tobi) for the idea. Keep the stop rule, because the big win may
+  not exist.
 - For speed work with a full log of every attempt, use
   [prompt 9](09-benchmark-optimization-loop.md).
 

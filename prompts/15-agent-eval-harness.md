@@ -14,6 +14,9 @@ different setups: model, prompt, skills loaded, harness config. For each run,
 record correctness against the known outcome, cost, wall-clock time, and how much
 human correction it needed.
 
+For each task that failed, first confirm that it still fails the same way with the
+setup it had then. If you cannot reproduce the failure, leave it out of the scores.
+
 Report a table of task type x setup. Name the cheapest setup that passes each task
 type. Save the harness and the task set in the repo so I can re-run it when models
 or prompts change.
@@ -27,4 +30,6 @@ or prompts change.
 **Origin**
 - From an AI assistant's answer to "how should I spend a large budget on my strongest
   model?" (November 2026). The ranking in that answer was its own guess.
+- Reproducing the real failure before you fix it comes from
+  [Theo on X](https://x.com/theo/status/2136193760891724100), Dec 24, 2026.
 - Limit: not yet run and measured by this repo. Open a PR with your result.

@@ -64,7 +64,7 @@ fifty websites is outcome maxxing.
 ## Ready-made prompts
 
 The meta prompt often points at a repo. These are the jobs it usually names. Prompts
-1-11, 22-24 and 27-32 cite a published method or the person who ran it, with the limit of
+1-11, 22-24 and 27-35 cite a published method or the person who ran it, with the limit of
 that evidence. 12, 15 and 16 came from an AI assistant's answer and are not yet tested
 here; a PR with a real source or your results is welcome. Prompts that were too niche
 or overlapped with another one are in [archive/](archive/), so some numbers are skipped.
@@ -100,6 +100,9 @@ rounded and was read on Dec 24, 2026.
 | 8 | [Large legacy refactor](prompts/08-large-refactor.md) | A phased plan, then verified steps with a commit each |
 | 9 | [Make it faster (benchmark loop)](prompts/09-benchmark-optimization-loop.md) | Measured speed gains + a ledger of every variant |
 | 10 | [Mutation-guided test hardening](prompts/10-mutation-test-hardening.md) | Tests proven to catch one class of bug |
+| 33 | [Make your CI faster and cheaper](prompts/33-faster-ci.md) | Ranked PRs with step times before and after |
+| 34 | [Delete tests that never catch anything](prompts/34-delete-useless-tests.md) | A smaller, faster suite with a reason for each deleted test |
+| 35 | [Cut what costs money or makes users wait](prompts/35-cut-costs-and-waits.md) | Small PRs for the ideas that survived a second agent |
 
 For your site and your agents:
 
@@ -145,7 +148,7 @@ Further reading on overnight runs:
 ## Contribute
 
 Ran it and got a job worth stealing? Open a PR with a new file under `prompts/`, or an
-issue with the prompt, the tool, and the result. The job must leave a durable artifact.
+issue with the prompt, the tool, and a before-and-after table of what you measured. The job must leave a durable artifact.
 
 ## Sources
 

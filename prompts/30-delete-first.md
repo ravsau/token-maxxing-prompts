@@ -17,6 +17,10 @@ and which assumption it was built on. Say if that assumption is still true.
 Work in this order: delete what is not needed, simplify what is left, and only then
 make anything faster.
 
+Before you remove anything, have a second agent try to prove it is needed. Imports
+are not the only callers: check config, entry points, build scripts and dynamic
+loading.
+
 Remove what you can prove is unused, on a separate branch, one commit for each
 removal. Run the tests after each one. List everything you are unsure about and let
 me decide.
@@ -36,6 +40,8 @@ me decide.
 - [Anthony Riera on X](https://x.com/anthonyriera/status/2119870644514893997), Nov 9,
   2026. **2,475 bookmarks.** Audits the codebase for weak assumptions, and deletes
   before simplifying.
+- [Theo on X](https://x.com/theo/status/2136193762397438207), Dec 24, 2026. The second agent that tries to prove
+  the code is needed comes from his "slop audit" prompt.
 - The evidence rule and the branch rule are ours. Bookmarks were read on Dec 23, 2026.
 - Limit: this wording has not been run and measured by this repo. Open a PR with your
   result.

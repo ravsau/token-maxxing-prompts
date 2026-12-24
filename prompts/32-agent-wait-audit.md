@@ -26,18 +26,27 @@ you left alone and why.
 
 - [Prompt 22](22-usage-autopsy.md) finds what used your tokens. This one finds what
   used your time.
+- This needs old logs. Set your agents to keep at least 6 months of history (in Claude
+  Code, `cleanupPeriodDays` in `settings.json`). Tip from
+  [Theo](https://x.com/theo/status/2136193754206015597).
 - Parallel calls can be logged as if each one waited for the slowest. Without the
   overlap rule, the totals come out too high.
 
-**Our result**
+## Before and after
 
-- One run on a video production repo, Dec 24, 2026, with a close earlier version of
-  this wording. Agents had waited 48.6 hours in 14 days.
-- It fixed two steps. Drawing captions went from 29 to 3.1 seconds. Getting a
-  9-minute piece of source video went from about 292 seconds to 16-27 seconds.
-- Those two steps were only 1.7 of the 48.6 hours, so the estimated saving is about
-  0.8 hours every two weeks.
-- The computer being asleep took at least 8.5 hours, which no code change would fix.
+One run on a video production repo, Dec 24, 2026, with a close earlier version of this
+wording.
+
+| | Before | After |
+|---|---:|---:|
+| Draw the captions for a video (3 runs each) | 29 s | 3.1 s |
+| Whole caption script, 172 s video (3 runs each) | 38.5 s | 13.5 s |
+| Get a 9-minute piece of source video (3 runs before, 4 after) | about 292 s | 16-27 s |
+
+- **Total effect is small:** agents had waited 48.6 hours in 14 days, and these steps
+  were only 1.7 of them. The estimated saving is about 0.8 hours every two weeks.
+- **What no code change would fix:** the computer was asleep for at least 8.5 of those
+  hours.
 
 **Origin**
 
