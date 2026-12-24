@@ -6,6 +6,8 @@ The tokens don't roll over. When a reset lands, the leftover capacity is gone.
 **This repo is one prompt.** Paste it into the tool that holds your context, and it
 tells you what is worth building with the tokens you are about to lose.
 
+If you use Claude Code or Codex, [sign up on Maven with your email](https://maven.com/cloudyeti/o/38f52c?utm_source=github&utm_content=token-maxxing-prompts) to get a free prompt that scores your repo's setup out of 100 in about 5 minutes, plus a 5-page PDF kit for fixing the weak spots.
+
 ## The TokenMaxxing meta prompt
 
 ```
