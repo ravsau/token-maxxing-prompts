@@ -62,7 +62,7 @@ fifty websites is outcome maxxing.
 ## Ready-made prompts
 
 The meta prompt often points at a repo. These are the jobs it usually names. Prompts
-1-11 and 22-24 cite a published method or the person who ran it, with the limit of
+1-11, 22-24 and 27 cite a published method or the person who ran it, with the limit of
 that evidence. 12, 15 and 16 came from an AI assistant's answer and are not yet tested
 here; a PR with a real source or your results is welcome. Prompts that were too niche
 or overlapped with another one are in [archive/](archive/), so some numbers are skipped.
@@ -96,6 +96,12 @@ For your plan itself, from people who measured their own usage:
 | 22 | [Usage autopsy: what ate your limit](prompts/22-usage-autopsy.md) | Your 20 costliest sessions, the cause of each, a rerunnable script |
 | 23 | [Price your month at API rates](prompts/23-api-price-receipt.md) | API-equivalent cost by model and project, next to what shipped |
 | 24 | [Overnight question queue](prompts/24-overnight-question-queue.md) | 10 research reports by morning, each resumable |
+
+For Claude only:
+
+| # | Prompt | What you get back |
+|---|--------|-------------------|
+| 27 | [Audit your agent harness](prompts/27-claude-harness-audit.md) | Workarounds built for older Claude models, with a proposed diff |
 
 ## Rules for big and unattended runs
 
