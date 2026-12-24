@@ -62,9 +62,10 @@ fifty websites is outcome maxxing.
 ## Ready-made prompts
 
 The meta prompt often points at a repo. These are the jobs it usually names. Prompts
-1-11 and 22-26 cite a published method or the person who ran it, with the limit of
-that evidence. 21 builds on 15. 12-20 came from an AI assistant's answer and are not
-yet tested here; a PR with a real source or your results is welcome.
+1-11 and 22-24 cite a published method or the person who ran it, with the limit of
+that evidence. 12, 15 and 16 came from an AI assistant's answer and are not yet tested
+here; a PR with a real source or your results is welcome. Prompts that were too niche
+or overlapped with another one are in [archive/](archive/), so some numbers are skipped.
 
 | # | Prompt | What you get back |
 |---|--------|-------------------|
@@ -80,20 +81,13 @@ yet tested here; a PR with a real source or your results is welcome.
 | 10 | [Mutation-guided test hardening](prompts/10-mutation-test-hardening.md) | Tests proven to catch one class of bug |
 | 11 | [Find the implicit state machines](prompts/11-implicit-state-machines.md) | A map of hidden lifecycles + the bugs they allow |
 
-For a whole portfolio of projects, not one repo:
+For your site and your agents:
 
 | # | Prompt | What you get back |
 |---|--------|-------------------|
 | 12 | [UI design tournament](prompts/12-ui-design-tournament.md) | 8-12 page versions scored, best ideas merged into one PR |
-| 13 | [Revenue leak investigation](prompts/13-revenue-leak-investigation.md) | Ranked leaks with sources + the top fix on a branch |
-| 14 | [Best-in-class product challenge](prompts/14-best-in-class-challenge.md) | A rubric, 10 competitors scored, one dimension you win |
 | 15 | [Evaluation harness for your agents](prompts/15-agent-eval-harness.md) | The cheapest model/setup that passes each task type |
 | 16 | [Customer journey testing](prompts/16-customer-journey-testing.md) | Friction points from persona runs + fixes in a PR |
-| 17 | [Go-to-market research](prompts/17-gtm-research.md) | Buyer, channels, 25 sourced prospects, draft messages |
-| 18 | [Video back-catalog optimization](prompts/18-video-back-catalog.md) | 15 ranked revival experiments with draft metadata |
-| 19 | [Portfolio investment committee](prompts/19-portfolio-investment-committee.md) | Scale / maintain / pivot / shut down, with evidence |
-| 20 | [Improve the machine](prompts/20-improve-the-machine.md) | 10 compounding improvements, tested and packaged |
-| 21 | [Turn old agent sessions into evals](prompts/21-agent-trace-evals.md) | A private benchmark built from your logs and before-and-after results |
 
 For your plan itself, from people who measured their own usage:
 
@@ -102,8 +96,6 @@ For your plan itself, from people who measured their own usage:
 | 22 | [Usage autopsy: what ate your limit](prompts/22-usage-autopsy.md) | Your 20 costliest sessions, the cause of each, a rerunnable script |
 | 23 | [Price your month at API rates](prompts/23-api-price-receipt.md) | API-equivalent cost by model and project, next to what shipped |
 | 24 | [Overnight question queue](prompts/24-overnight-question-queue.md) | 10 research reports by morning, each resumable |
-| 25 | [Reset-day oracle](prompts/25-reset-day-oracle.md) | One-page memos on your five hardest open questions |
-| 26 | [Run a job only when quota is spare](prompts/26-quota-gated-background-runs.md) | A scheduler that turns expiring quota into small PRs |
 
 ## Rules for big and unattended runs
 

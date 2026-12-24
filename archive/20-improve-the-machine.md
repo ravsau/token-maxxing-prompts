@@ -34,7 +34,7 @@ session ends.
 **Notes**
 - Token maxxing: spend 500k tokens redesigning five websites. Outcome maxxing: spend
   500k tokens on a tested method that keeps improving fifty.
-- Pair it with [15](15-agent-eval-harness.md) so you can measure whether it worked.
+- Pair it with [15](../prompts/15-agent-eval-harness.md) so you can measure whether it worked.
 
 **Origin**
 - From an AI assistant's answer to "how should I spend a large budget on my strongest

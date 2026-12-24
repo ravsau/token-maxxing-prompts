@@ -78,13 +78,13 @@ that case. Report results from runs actually completed.
 
 **Notes**
 
-- Use [15](15-agent-eval-harness.md) when you already have a task set and want to
+- Use [15](../prompts/15-agent-eval-harness.md) when you already have a task set and want to
   compare setups. This prompt starts with the archive and builds the case set.
 - A locally installed agent may still use a remote model. Check where the data
   goes before you give the agent access to logs.
 
 **Origin**
 
-- Builds on prompt [15](15-agent-eval-harness.md) and the use of real tasks with
+- Builds on prompt [15](../prompts/15-agent-eval-harness.md) and the use of real tasks with
   reproducible starting states in [SWE-bench](https://arxiv.org/abs/2310.06770).
 - This prompt has no published trial results in this repository.
