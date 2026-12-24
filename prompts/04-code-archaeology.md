@@ -31,5 +31,8 @@ Do not delete or change anything. This is a mapping pass — I decide what to cu
   [Engineering at Meta](https://engineering.fb.com/2023/10/24/data-infrastructure/automating-dead-code-cleanup/)
 - Google, Sensenmann: the same method at Google.
   [Google Testing Blog](https://testing.googleblog.com/2023/04/sensenmann-code-deletion-at-scale.html)
-- Limit: both are automated pipelines with production logs, not LLM agents. This prompt
+- [Emanuele Di Pietro on X](https://x.com/emanueledpt/status/2111457244311347691), Oct 17,
+  2026: a Codex prompt that proves code and tests are unused before it removes them.
+  **1,805 bookmarks**, read on Dec 23, 2026.
+- Limit: Meta's and Google's are automated pipelines with production logs, not LLM agents. This prompt
   uses their evidence rule, not their tooling.

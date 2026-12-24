@@ -55,7 +55,10 @@ Do not modify code. Put concrete issues before theoretical ones.
 
 **Origin**
 - Steve Ruiz posted the short prompt on X on Oct 31, 2026 with the words "good prompt".
-  [Post](https://x.com/steveruizok/status/2116552016218710389)
+  [Post](https://x.com/steveruizok/status/2116552016218710389). **16,014 bookmarks.**
+- [Vox on X](https://x.com/Voxyz_ai/status/2119444845890617507), Nov 8, 2026, added a
+  goal for users, developers and agents. **22,612 bookmarks.** Both counts were read on
+  Dec 23, 2026.
 - Limit: the evidence is posts and PRs from people who ran it on their own code. There
   is no controlled comparison against a plain "find bugs" prompt, and the number of
   findings depends on the repo.

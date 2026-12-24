@@ -62,24 +62,40 @@ fifty websites is outcome maxxing.
 ## Ready-made prompts
 
 The meta prompt often points at a repo. These are the jobs it usually names. Prompts
-1-11, 22-24 and 27 cite a published method or the person who ran it, with the limit of
+1-11, 22-24 and 27-31 cite a published method or the person who ran it, with the limit of
 that evidence. 12, 15 and 16 came from an AI assistant's answer and are not yet tested
 here; a PR with a real source or your results is welcome. Prompts that were too niche
 or overlapped with another one are in [archive/](archive/), so some numbers are skipped.
+
+### Most bookmarked on X
+
+Prompts whose source post has more than 1,000 bookmarks, highest first. Each page links
+the post and its author. Counts were read on Dec 23, 2026.
+
+| Bookmarks | # | Prompt | Posted by | What you get back |
+|---:|---|--------|-----------|-------------------|
+| 40,402 | 28 | [Be delusional](prompts/28-be-delusional.md) | [@poteto](https://x.com/poteto/status/2126754224843473374) | A much bigger change than you would have asked for, with proof |
+| 25,673* | 29 | [Never correct it twice](prompts/29-corrections-into-rules.md) | [@trq212](https://x.com/trq212/status/2061907337154367865) | Rules made from the corrections you keep giving |
+| 22,612 | 11 | [Find the implicit state machines](prompts/11-implicit-state-machines.md) | [@Voxyz_ai](https://x.com/Voxyz_ai/status/2119444845890617507), after [@steveruizok](https://x.com/steveruizok/status/2116552016218710389) | A map of hidden lifecycles + the bugs they allow |
+| 7,895 | 6 | [Mine sessions into a reusable skill](prompts/06-mine-into-skill.md) | [@reach_vb](https://x.com/reach_vb/status/2058538305872949490) | The smallest reusable skill/CLI/subagent |
+| 7,610 | 31 | [Pre-launch security check](prompts/31-pre-launch-security-check.md) | [@suraj_sharma14](https://x.com/suraj_sharma14/status/2131313038560989213) | Common holes with a file, a line and a fix |
+| 7,561 | 30 | [Delete first](prompts/30-delete-first.md) | [@Voxyz_ai](https://x.com/Voxyz_ai/status/2124548469540974596) | A smaller codebase + a list of doubts to decide |
+| 1,805 | 4 | [Code archaeology](prompts/04-code-archaeology.md) | [@emanueledpt](https://x.com/emanueledpt/status/2111457244311347691) | A module map + evidence-backed cleanup candidates |
+
+\* For the whole article. This prompt is one of its examples.
+
+### All the others
 
 | # | Prompt | What you get back |
 |---|--------|-------------------|
 | 1 | [Parallel read-only repo audit](prompts/01-parallel-repo-audit.md) | A ranked bug/risk report from specialist reviewers |
 | 2 | [Fix one bounded bug category](prompts/02-fix-bug-category.md) | A clean PR with a definition of done + verification |
 | 3 | [Test-debt pass](prompts/03-test-debt.md) | Missing tests written, flaky tests isolated |
-| 4 | [Code archaeology](prompts/04-code-archaeology.md) | A module map + evidence-backed cleanup candidates |
 | 5 | [ADRs from real code](prompts/05-adrs-from-code.md) | Decision records with cited files and commits |
-| 6 | [Mine sessions into a reusable skill](prompts/06-mine-into-skill.md) | The smallest reusable skill/CLI/subagent |
 | 7 | [Repo maintenance sweep](prompts/07-repo-maintenance.md) | Triaged issues/PRs + next high-value actions |
 | 8 | [Large legacy refactor](prompts/08-large-refactor.md) | A phased plan, then verified steps with a commit each |
 | 9 | [Make it faster (benchmark loop)](prompts/09-benchmark-optimization-loop.md) | Measured speed gains + a ledger of every variant |
 | 10 | [Mutation-guided test hardening](prompts/10-mutation-test-hardening.md) | Tests proven to catch one class of bug |
-| 11 | [Find the implicit state machines](prompts/11-implicit-state-machines.md) | A map of hidden lifecycles + the bugs they allow |
 
 For your site and your agents:
 

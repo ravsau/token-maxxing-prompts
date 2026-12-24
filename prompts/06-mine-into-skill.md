@@ -27,10 +27,12 @@ Show me the workflow you identified and why, then the artifact.
   when an edit makes it worse. Measure with [prompt 15](15-agent-eval-harness.md).
 
 **Origin**
+- [Vaibhav Srivastav on X](https://x.com/reach_vb/status/2058538305872949490), May 24,
+  2026: a longer Codex prompt that turns repeated work into the smallest useful skill,
+  subagent or automation. **7,895 bookmarks**, read on Dec 23, 2026.
 - Anthropic: ask the agent to capture its successful approaches and common mistakes
   in a skill.
   [Agent Skills](https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills)
 - OpenAI: "Keep each skill focused on one job."
   [Skills in ChatGPT and Codex](https://learn.chatgpt.com/docs/build-skills)
-- Limit: no source measures the benefit, and no source describes a pass over many old
-  sessions.
+- Limit: no source measures the benefit.
