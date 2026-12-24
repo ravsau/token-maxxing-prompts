@@ -1,5 +1,7 @@
 # 28. Be delusional
 
+> Inspired by: [@poteto on X](https://x.com/poteto/status/2126754224843473374) (40,402 bookmarks) and [@mattshumer_ on X](https://x.com/mattshumer_/status/2132208873868292126) (5,147 bookmarks). Counts from Dec 23, 2026.
+
 Ask for a result that sounds impossible, and add a guardrail and a way to prove it.
 A small ask gets a small fix. A huge ask pushes the agent to rethink the slow part.
 

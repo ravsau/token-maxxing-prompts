@@ -1,5 +1,7 @@
 # 6. Mine your history into a reusable skill
 
+> Related post: [@reach_vb on X](https://x.com/reach_vb/status/2058538305872949490) (7,895 bookmarks). Counts from Dec 23, 2026.
+
 Turn the work you've already done into a tool you can reuse. This compounds — every
 future session gets cheaper.
 

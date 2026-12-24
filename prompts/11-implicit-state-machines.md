@@ -1,5 +1,7 @@
 # 11. Find the implicit state machines
 
+> Inspired by: [@steveruizok on X](https://x.com/steveruizok/status/2116552016218710389) (16,014 bookmarks) and [@Voxyz_ai on X](https://x.com/Voxyz_ai/status/2119444845890617507) (22,612 bookmarks). Counts from Dec 23, 2026.
+
 A whole-repo read. The agent traces every place where state changes (booleans,
 timestamps, nullable fields, `if` checks) and rebuilds the lifecycles your app
 actually has. It needs a large context and a lot of reading, which is what spare

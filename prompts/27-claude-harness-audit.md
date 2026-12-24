@@ -1,5 +1,7 @@
 # 27. Audit your agent harness (Claude only)
 
+> Found through: [@dani_avila7 on X](https://x.com/dani_avila7/status/2128567822985146737) (847 bookmarks). Counts from Dec 23, 2026.
+
 Find the workarounds you built for an older Claude model that may only cost you
 tokens now.
 

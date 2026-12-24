@@ -1,5 +1,7 @@
 # 4. Code archaeology
 
+> Related post: [@emanueledpt on X](https://x.com/emanueledpt/status/2111457244311347691) (1,805 bookmarks). Counts from Dec 23, 2026.
+
 Point it at the parts of the repo nobody understands anymore. It has the patience
 to read every old PR and neglected module; you don't.
 

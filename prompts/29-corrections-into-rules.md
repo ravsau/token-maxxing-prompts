@@ -1,5 +1,7 @@
 # 29. Never correct it twice
 
+> Inspired by: [@trq212 on X](https://x.com/trq212/status/2061907337154367865) (25,673 bookmarks). Counts from Dec 23, 2026.
+
 Find the corrections you keep giving your agent and turn them into rules it reads at
 the start of every session.
 

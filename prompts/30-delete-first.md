@@ -1,5 +1,7 @@
 # 30. Delete first
 
+> Inspired by: [@Voxyz_ai on X](https://x.com/Voxyz_ai/status/2124548469540974596) (7,561 bookmarks) and [@anthonyriera on X](https://x.com/anthonyriera/status/2119870644514893997) (2,475 bookmarks). Counts from Dec 23, 2026.
+
 Have the agent question what your project still needs, and remove it before anyone
 spends time improving it.
 

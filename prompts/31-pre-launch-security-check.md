@@ -1,5 +1,7 @@
 # 31. Pre-launch security check
 
+> Inspired by: [@suraj_sharma14 on X](https://x.com/suraj_sharma14/status/2131313038560989213) (7,610 bookmarks). Counts from Dec 23, 2026.
+
 Check an app you own for the simple holes people try first, before you launch it.
 
 **Copy-paste:**
