@@ -28,18 +28,26 @@ service.
 ## Before and after
 
 One run on a website repo, Dec 24, 2026. Its CI opens 253 pages in a browser before
-each deploy.
+each deploy. Google's Gemini Neon got the prompt with the step timings and the code. Claude tested
+the fix and closed one gap in it. All times are from GitHub's own 2-core machines.
 
 | | Before | After |
 |---|---:|---:|
-| Browser test, 253 pages (2 runs each, on a Mac) | 75-81 s | 25-27 s |
-| Broken pages caught, of 4 broken on purpose | not tested | 4 |
+| Whole deploy | 430 s (median of 34) | 283 s (first run) |
+| Billed minutes per deploy | 8 | 5 |
+| Browser test, 253 pages | 210 s (median of 34) | 62 s (first run) |
+| Pages broken on purpose that were caught | not tested | 5 of 5 |
 
 - **Cause:** the test blocked outside requests in a way that also turned off the
-  browser cache, so each page downloaded the same shared files again.
+  browser cache, so each page downloaded the same shared files again. The fix keeps the
+  cache and reuses browser tabs.
+- **Below the 2x goal:** the deploy is about 1.5x faster. The site build, about 100 s,
+  is now the slowest step.
+- **What did not clearly help:** running unit test files in parallel saved 6-9 s in a
+  side-by-side test, but the first real deploy took 45 s for that step, against a median
+  of 35 s before.
 - **Side effect we had to fix:** Chrome sometimes hung on shutdown after the change.
   Run the whole suite, not only a sample.
-- Timings on GitHub's own machines will be added here.
 
 **Notes**
 
