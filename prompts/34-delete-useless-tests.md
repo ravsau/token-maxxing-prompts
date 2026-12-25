@@ -31,18 +31,19 @@ One run on a website repo, Dec 24, 2026.
 | | Before | After |
 |---|---:|---:|
 | Test files | 72 | 71 |
-| Checks removed | | 15 |
+| Checks the agent proposed to remove | | 15 |
 | Suite time, median of 5 runs | 8.6 s | 8.2 s (no real change) |
 | Tests found that could never catch a bug | | 1 file, 6 checks |
 
 - **The useful find:** one test file checked its own pasted copy of the code. With the
-  real feature switched off, every test still passed. That feature needs a real test, so
-  ask for one in place of the deleted file.
+  real feature switched off, every test still passed. We replaced it with a test that runs
+  the real code, and it caught all 5 breaks we tried.
 - **It did not save time.** The suite was already fast. Run this prompt to find tests that
   give false confidence, or on a suite that is slow.
 - **Step 4 saved tests:** about 10 checks looked useless, but each was the only one that
   caught its break.
-- CI time after is not measured, and the change is not merged.
+- We merged only the replacement test. The other 9 removals saved no time, so we kept
+  those checks.
 
 **Notes**
 
