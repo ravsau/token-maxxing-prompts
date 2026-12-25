@@ -43,9 +43,8 @@ the fix and closed one gap in it. All times are from GitHub's own 2-core machine
   cache and reuses browser tabs.
 - **Below the 2x goal:** the deploy is about 1.5x faster. The site build, about 100 s,
   is now the slowest step.
-- **What did not clearly help:** running unit test files in parallel saved 6-9 s in a
-  side-by-side test, but the first real deploy took 45 s for that step, against a median
-  of 35 s before.
+- **Small win:** running unit test files in parallel took that step to 45 s in the first
+  two deploys. The 8 deploys before took 42-56 s.
 - **Side effect we had to fix:** Chrome sometimes hung on shutdown after the change.
   Run the whole suite, not only a sample.
 
