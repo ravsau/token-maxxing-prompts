@@ -52,6 +52,20 @@ If the short one returns shallow ideas, use the
 2. Hand the ideas to a coding agent on your machine (Codex CLI, Claude Code, Cowork)
    and build them before the reset.
 
+## Turn the settings up
+
+The prompt decides what gets built. These settings decide how much work the agent puts into it.
+
+| To do this | Claude Code | Codex |
+|---|---|---|
+| Think harder | `/effort xhigh` or `/effort max` | `/model` → **More reasoning…** |
+| Split big tasks across agents | `/effort ultracode` | Pick **Ultra** in the same menu |
+| Run more subagents | Add "use at least 10 subagents in parallel" to the prompt | Same |
+| Use a larger model | `/model opus` | `/model` → `gpt-6.3-astra` |
+| Run more jobs per reset | Large model plans, Sonnet subagents do the work | Large model plans, Luna subagents do the work |
+
+[The full guide](guides/turn-it-up.md) shows how to set up, check and turn off each one, and which settings bill you extra.
+
 ## The rule
 
 Only spend leftover tokens on work that leaves a **durable artifact**: something
@@ -137,7 +151,8 @@ For Claude only:
 - **Use smaller subagents.** Run the grunt work (search, per-file edits, first-pass
   review) on a smaller model with fast mode off. Keep the large model for the plan,
   the verification of findings, and the final report.
-- **Cap parallel subagents at ~6.** More mostly duplicates.
+- **Give each subagent its own piece of work.** Past about 6 on the same question, they
+  mostly duplicate each other.
 
 Further reading on overnight runs:
 [playbook](https://trystandby.com/guides/run-claude-code-overnight) ·
