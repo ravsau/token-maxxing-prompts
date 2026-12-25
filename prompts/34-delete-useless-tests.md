@@ -26,8 +26,23 @@ and suite time and CI time before and after.
 
 ## Before and after
 
-Not measured yet. Compare the number of tests, suite time, CI time, and
-how many bugs added on purpose are still caught.
+One run on a website repo, Dec 24, 2026.
+
+| | Before | After |
+|---|---:|---:|
+| Test files | 72 | 71 |
+| Checks removed | | 15 |
+| Suite time, median of 5 runs | 8.6 s | 8.2 s (no real change) |
+| Tests found that could never catch a bug | | 1 file, 6 checks |
+
+- **The useful find:** one test file checked its own pasted copy of the code. With the
+  real feature switched off, every test still passed. That feature needs a real test, so
+  ask for one in place of the deleted file.
+- **It did not save time.** The suite was already fast. Run this prompt to find tests that
+  give false confidence, or on a suite that is slow.
+- **Step 4 saved tests:** about 10 checks looked useless, but each was the only one that
+  caught its break.
+- CI time after is not measured, and the change is not merged.
 
 **Notes**
 
@@ -41,4 +56,4 @@ how many bugs added on purpose are still caught.
   baseline, the 30-day search for tests that caught mistakes, and the delete reasons
   are his.
 - Breaking the code on purpose before a delete is ours.
-- Limit: not yet run and measured by this repo. Open a PR with your result.
+- Limit: one run on one repo.
