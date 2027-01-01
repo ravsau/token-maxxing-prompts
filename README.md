@@ -118,6 +118,9 @@ rounded and was read on Dec 24, 2026.
 | 34 | [Delete tests that never catch anything](prompts/34-delete-useless-tests.md) | A smaller, faster suite with a reason for each deleted test |
 | 35 | [Cut what costs money or makes users wait](prompts/35-cut-costs-and-waits.md) | Small PRs for the ideas that survived a second agent |
 | 36 | [Turn your past bugs into CI checks](prompts/36-ci-checks-from-past-bugs.md) | CI checks proven against the commit before each old fix |
+| 37 | [Audit in rounds until nothing new turns up](prompts/37-audit-in-rounds.md) | Fixed bugs, each with a test, + a report for each area |
+| 38 | [Test whether your skills help](prompts/38-test-your-skills.md) | A keep or remove verdict for each skill, from your own merged PRs |
+| 39 | [Break your agent's tools on purpose](prompts/39-break-your-agents-tools.md) | A repeatable fault test + fixes for false claims of success |
 
 For your site and your agents:
 
