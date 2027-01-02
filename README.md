@@ -1,10 +1,11 @@
-# Token Maxxing: the prompt to run before your AI usage resets
+# Token Maxxing: prompts to run before your AI usage resets
 
 You pay a flat monthly fee for Codex, ChatGPT, Claude Code, Claude, Gemini or Cursor.
 The tokens don't roll over. When a reset lands, the leftover capacity is gone.
 
-**This repo is one prompt.** Paste it into the tool that holds your context, and it
-tells you what is worth building with the tokens you are about to lose.
+**Start with the meta prompt below, or pick a ready-made prompt.** Paste one into
+Claude Code, Codex, or Antigravity (including `/swarm`) so leftover tokens before a
+reset leave behind durable work.
 
 If you use Claude Code or Codex, [sign up on Maven with your email](https://maven.com/cloudyeti/o/38f52c?utm_source=github&utm_content=token-maxxing-prompts) to get a free prompt that scores your repo's setup out of 100 in about 5 minutes, plus a 5-page PDF kit for fixing the weak spots.
 
