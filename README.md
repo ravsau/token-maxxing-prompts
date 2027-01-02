@@ -121,6 +121,9 @@ rounded and was read on Dec 24, 2026.
 | 37 | [Audit in rounds until nothing new turns up](prompts/37-audit-in-rounds.md) | Fixed bugs, each with a test, + a report for each area |
 | 38 | [Test whether your skills help](prompts/38-test-your-skills.md) | A keep or remove verdict for each skill, from your own merged PRs |
 | 39 | [Break your agent's tools on purpose](prompts/39-break-your-agents-tools.md) | A repeatable fault test + fixes for false claims of success |
+| 40 | [Roll one upgrade across many repos in parallel](prompts/40-multi-repo-upgrade-wave.md) | Isolated worktree PRs + verifier table across N repos/services |
+| 41 | [Build a feature in TDD waves with a blind verifier](prompts/41-tdd-wave-swarm.md) | Acceptance tests first + blind-verified wave commits |
+| 42 | [Build a flow in parallel with a live browser verifier](prompts/42-fullstack-build-with-browser-verifier.md) | Parallel API/UI/copy build + live desktop/mobile browser QA |
 
 For your site and your agents:
 
